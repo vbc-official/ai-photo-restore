@@ -1,0 +1,18 @@
+{
+  "name": "ai-photo-restore",
+  "displayName": "AI Photo Restore (AI-39) — Phục chế ảnh cũ bị mờ hoặc trầy xước",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-photo-restore",
+  "homepage": "https://github.com/vbc-official/ai-photo-restore",
+  "description": "Phục chế ảnh cũ bị mờ hoặc trầy xước. Dành cho Gia đình.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Cần phục chế ảnh cũ bị rách, gấp nếp (creases), trầy xước (scratches), mốc ẩm (mold), phai màu (fading) hoặc nhòe chuyển động (motion blur)",
+    "Muốn tô màu tự nhiên (natural colorization) cho ảnh đen trắng hoặc ảnh sepia xưa mà vẫn giữ đúng tông da người Việt và bối cảnh lịch sử",
+    "Cần xuất bản in khổ lớn (ảnh thờ, khung ảnh gia đình 13×18, 20×30, 30×45 cm) nhưng file gốc có độ phân giải thấp hoặc bị chụp lại từ ảnh giấy"
+  ]
+}
