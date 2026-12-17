@@ -1,47 +1,48 @@
 # AI Photo Restore
 
-> **Phục chế ảnh cũ bị mờ hoặc trầy xước.** - Dành cho **Gia đình** | Phân nhóm: **Dễ lan truyền** | Danh mục: `Design, Lifestyle`
+> **EN:** Restore blurry, faded, or scratched old photos | **VI:** Phục chế ảnh cũ bị mờ hoặc trầy xước
+> **Target Users / Đối tượng:** Families / Gia đình | **Group:** Dễ lan truyền | **Categories:** `Design, Lifestyle`
 
-Phục chế ảnh cũ bị mờ hoặc trầy xước.
+Restore blurry, faded, or scratched old photos. Phục chế ảnh cũ bị mờ hoặc trầy xước.
 
 ---
 
-## Khi nào sử dụng (When to Use)
+## When to Use / Khi nào sử dụng
 
 - Cần phục chế ảnh cũ bị rách, gấp nếp (creases), trầy xước (scratches), mốc ẩm (mold), phai màu (fading) hoặc nhòe chuyển động (motion blur).
 - Muốn tô màu tự nhiên (natural colorization) cho ảnh đen trắng hoặc ảnh sepia xưa mà vẫn giữ đúng tông da người Việt và bối cảnh lịch sử.
 - Cần xuất bản in khổ lớn (ảnh thờ, khung ảnh gia đình 13×18, 20×30, 30×45 cm) nhưng file gốc có độ phân giải thấp hoặc bị chụp lại từ ảnh giấy.
 - Cần viết prompt chi tiết, thông số kiểm soát (control weights, face restoration strength) hoặc checklist hậu kỳ cho các công cụ phục chế ảnh AI.
 
-## Quy trình thực hiện (Workflow)
+## Workflow / Quy trình thực hiện
 
 1. Bảng xử lý tình huống đặc biệt (Edge-Case Troubleshooting)
 2. Nguyên tắc không làm (Guardrails)
 
-## Tài liệu bên trong
+## Inside This Skill / Tài liệu bên trong
 
-- [skills/ai-photo-restore/SKILL.md](./skills/ai-photo-restore/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-photo-restore/references/templates.md](./skills/ai-photo-restore/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-photo-restore/SKILL.md](./skills/ai-photo-restore/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
+- [skills/ai-photo-restore/references/templates.md](./skills/ai-photo-restore/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
 
 ---
 
-## Cài đặt (Installation)
+## Installation / Cài đặt
 
 ```bash
 git clone https://github.com/vbc-official/ai-photo-restore.git
 ```
 
-### Antigravity (dạng Plugin)
-Chép thư mục `ai-photo-restore/` vào:
+### Antigravity (Plugin)
+Copy `ai-photo-restore/` into your plugins directory / Chép thư mục `ai-photo-restore/` vào:
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-photo-restore\`
 - **macOS / Linux:** `~/.gemini/config/plugins/ai-photo-restore/`
 
-### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (dạng Skill độc lập)
-Chép thư mục `skills/ai-photo-restore/` vào thư mục skills tương ứng (`~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.agents/skills/` trong dự án).
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
+Copy `skills/ai-photo-restore/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
 
 ---
 
-## Giấy phép
+## License / Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
-Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
+Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
+Part of [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

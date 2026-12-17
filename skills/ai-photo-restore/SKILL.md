@@ -13,6 +13,8 @@ metadata:
 
 # AI Photo Restore - Phục chế ảnh cũ & kỷ niệm gia đình
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill hướng dẫn phân tích mức độ hư hại của ảnh cũ (ảnh gia đình, ảnh thờ, ảnh phim scan, ảnh chụp lại qua kính) và xây dựng quy trình phục chế chuẩn mực. Mục tiêu tối thượng là **giữ nguyên bản sắc khuôn mặt (facial identity)**, thần thái và chi tiết trang phục theo đúng niên đại, tuyệt đối không "AI-hóa" làm biến dạng người thật.
 
 ## Khi nào kích hoạt (When to Use)
