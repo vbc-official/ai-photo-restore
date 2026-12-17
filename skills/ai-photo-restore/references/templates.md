@@ -1,4 +1,4 @@
-# Templates & Worked Example — AI Photo Restore
+# Templates & Worked Example - AI Photo Restore
 
 Tài liệu cung cấp 2 mẫu chuẩn (copy-ready) và 1 ví dụ thực tế tiếng Việt để triển khai phục chế ảnh cũ cho gia đình.
 
@@ -18,7 +18,7 @@ Tài liệu cung cấp 2 mẫu chuẩn (copy-ready) và 1 ví dụ thực tế t
   1. Pre-clean: [Cắt cúp, cân thẳng, khử lóa kính]
   2. De-scratch / Inpaint: [Xóa vết gấp và mốc quanh nền, giữ nguyên chi tiết mặt]
   3. Face Fidelity: [CodeFormer fidelity = 0.78 | Giữ nếp nhăn tự nhiên]
-  4. Colorization: [Có / Không — Bảng màu: da ấm tự nhiên, nền trầm 70% saturation]
+  4. Colorization: [Có / Không - Bảng màu: da ấm tự nhiên, nền trầm 70% saturation]
   5. Upscale & Print: [Upscale 4x -> Xuất khổ 20x30 cm @ 300 DPI (2362x3543 px)]
 ```
 
@@ -30,7 +30,7 @@ Tài liệu cung cấp 2 mẫu chuẩn (copy-ready) và 1 ví dụ thực tế t
 [RESTORE PROMPT]
 Restore and repair this vintage family photograph while strictly preserving the exact facial identity, bone structure, expression, eye shape, and age characteristics of the person(s). Remove all physical scratches, fold creases, dust spots, mold stains, and motion blur. Recover natural skin texture with subtle pores and realistic film grain, avoiding plastic or overly smooth AI skin. Keep period-accurate clothing details and hairstyle faithful to the original image. Balanced contrast, natural lighting, crisp sharp focus on the eyes.
 
-[COLORIZATION ADD-ON — Chỉ thêm khi người dùng yêu cầu lên màu]
+[COLORIZATION ADD-ON - Chỉ thêm khi người dùng yêu cầu lên màu]
 Apply subtle, historically accurate natural colorization: realistic warm Vietnamese skin tones, muted natural fabric colors, soft desaturated vintage background, gentle daylight balance without oversaturation.
 
 [NEGATIVE PROMPT]

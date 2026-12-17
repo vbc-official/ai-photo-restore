@@ -1,6 +1,6 @@
-# AI Photo Restore (`AI-39`)
+# AI Photo Restore
 
-> **Phục chế ảnh cũ bị mờ hoặc trầy xước.** — Dành cho **Gia đình** | Phân nhóm: **Dễ lan truyền** | Danh mục: `Design, Lifestyle`
+> **Phục chế ảnh cũ bị mờ hoặc trầy xước.** - Dành cho **Gia đình** | Phân nhóm: **Dễ lan truyền** | Danh mục: `Design, Lifestyle`
 
 Phục chế ảnh cũ bị mờ hoặc trầy xước.
 
@@ -15,16 +15,13 @@ Phục chế ảnh cũ bị mờ hoặc trầy xước.
 
 ## Quy trình thực hiện (Workflow)
 
-1. **Chẩn đoán hư hại (Damage Diagnosis):**
-2. **Tiền xử lý & Khử khuyết tật thô (Pre-clean & De-scratch):**
-3. **Khử nhiễu & Phục hồi độ nét khuôn mặt (De-noise & Face Fidelity):**
-4. **Tô màu tự nhiên theo niên đại (Period-Accurate Colorization):**
-5. **Nâng cấp độ phân giải & Chuẩn hóa in ấn (Upscale & Print DPI Sizing):**
+1. Bảng xử lý tình huống đặc biệt (Edge-Case Troubleshooting)
+2. Nguyên tắc không làm (Guardrails)
 
 ## Tài liệu bên trong
 
-- [skills/ai-photo-restore/SKILL.md](./skills/ai-photo-restore/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-photo-restore/references/templates.md](./skills/ai-photo-restore/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-photo-restore/SKILL.md](./skills/ai-photo-restore/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-photo-restore/references/templates.md](./skills/ai-photo-restore/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -46,5 +43,5 @@ Chép thư mục `skills/ai-photo-restore/` vào thư mục skills tương ứng
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
