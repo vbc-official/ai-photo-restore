@@ -1,14 +1,7 @@
 ---
 name: ai-photo-restore
-description: "Phục chế ảnh cũ bị mờ, trầy xước, ố vàng hoặc mất nét cho gia đình: chẩn đoán hư hại, lên pipeline khôi phục từng bước, giữ nguyên nhận diện khuôn mặt & trang phục lịch sử, chuẩn hóa DPI in ấn."
-metadata:
-  code: "AI-39"
-  title: "AI Photo Restore"
-  group: "Dễ lan truyền"
-  priority: null
-  target_users: "Gia đình"
-  menu_categories: ["Design", "Lifestyle"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Photo Restore: Phục chế ảnh cũ bị mờ, trầy xước, ố vàng hoặc mất nét cho gia đình: chẩn đoán hư hại, lên pipeline khôi phục từng bước, giữ nguyên nhận diện khuôn mặt & trang phục lịch sử, chuẩn hóa DPI in ấn.
 ---
 
 # AI Photo Restore - Phục chế ảnh cũ & kỷ niệm gia đình
