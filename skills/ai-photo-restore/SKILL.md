@@ -1,7 +1,7 @@
 ---
 name: ai-photo-restore
 description: >-
-  Use when applying AI Photo Restore: Phục chế ảnh cũ bị mờ, trầy xước, ố vàng hoặc mất nét cho gia đình: chẩn đoán hư hại, lên pipeline khôi phục từng bước, giữ nguyên nhận diện khuôn mặt & trang phục lịch sử, chuẩn hóa DPI in ấn.
+  Use when you need to restore blurry, faded, or scratched old photos | Kích hoạt khi cần phục chế ảnh cũ bị mờ hoặc trầy xước.
 ---
 
 # AI Photo Restore - Phục chế ảnh cũ & kỷ niệm gia đình

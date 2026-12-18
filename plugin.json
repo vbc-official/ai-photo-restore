@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-photo-restore",
   "homepage": "https://github.com/vbc-official",
-  "description": "Restore blurry, faded, or scratched old photos. Phục chế ảnh cũ bị mờ hoặc trầy xước. Target: Families / Gia đình.",
+  "description": "Restore blurry, faded, or scratched old photos | Phục chế ảnh cũ bị mờ hoặc trầy xước",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Cần phục chế ảnh cũ bị rách, gấp nếp (creases), trầy xước (scratches), mốc ẩm (mold), phai màu (fading) hoặc nhòe chuyển động (motion blur)",

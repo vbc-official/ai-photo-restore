@@ -52,6 +52,14 @@ Copy `skills/ai-photo-restore/` into `~/.gemini/config/skills/`, `~/.claude/skil
 - *"Muốn tô màu tự nhiên (natural colorization) cho ảnh đen trắng hoặc ảnh sepia xưa mà vẫn giữ đúng tông da người Việt và bối cảnh lịch sử"*
 - *"Cần xuất bản in khổ lớn (ảnh thờ, khung ảnh gia đình 13×18, 20×30, 30×45 cm) nhưng file gốc có độ phân giải thấp hoặc bị chụp lại từ ảnh giấy"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Restore blurry, faded, or scratched old photos
+- **Target Audience:** Families
+- **Operating Manual:** See [skills/ai-photo-restore/SKILL.md](./skills/ai-photo-restore/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-photo-restore to restore blurry, faded, or scratched old photos."*
+
 ---
 
 ## License / Giấy phép
